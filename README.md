@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🍽️ Samad Telegram Bot & Async Python Client
+# 🍽️ Samad Shortcut — Telegram Bot & Async Python Client
 
 **ربات تلگرام و کلاینت ناهمگام (Async) پایتون برای مدیریت رزرو غذای سامانه سماد (دانشگاه علم و صنعت ایران)**
 
@@ -38,7 +38,7 @@
 ## 📁 ساختار پروژه (Project Structure)
 
 ```text
-samad-telegram-bot/
+samad-shortcut/
 ├── samad_client/
 │   ├── __init__.py     # خروجی‌های عمومی پکیج
 │   ├── client.py       # کلاینت Async سماد (SamadClient) و متدهای API
@@ -58,8 +58,8 @@ samad-telegram-bot/
 ### ۱. کلون کردن مخزن و ساخت محیط مجازی
 
 ```bash
-git clone https://github.com/DramirzZ/samad-telegram-bot.git
-cd samad-telegram-bot
+git clone https://github.com/DramirzZ/samad-shortcut.git
+cd samad-shortcut
 
 python -m venv .venv
 # Windows:
