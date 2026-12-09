@@ -2,7 +2,7 @@
 
 # 🍽️ Samad Shortcut — Telegram Bot & Async Python Client
 
-**ربات تلگرام و کلاینت ناهمگام (Async) پایتون برای مدیریت رزرو غذای سامانه سماد (دانشگاه علم و صنعت ایران)**
+**ربات تلگرام و کلاینت ناهمگام (Async) پایتون برای مدیریت رزرو غذای سامانه سماد (قابل استفاده برای تمام دانشگاه‌ها)**
 
 [![Python](https://img.shields.io/badge/Python-3.10+-0D0D10?style=for-the-badge&logo=python&logoColor=F43F5E)](https://python.org)
 [![httpx](https://img.shields.io/badge/httpx-Async_Client-0D0D10?style=for-the-badge&logo=fastapi&logoColor=E11D48)](https://www.python-httpx.org/)
@@ -14,6 +14,7 @@
 
 ## ✨ ویژگی‌ها (Features)
 
+- **سازگار با تمام دانشگاه‌های تحت سامانه سماد:** قابلیت تنظیم آدرس سرور دانشگاه (`base_url`) و شناسه سلف (`self_id`) برای استفاده در هر دانشگاهی که از سماد استفاده می‌کند.
 - **کلاینت کاملاً Async بر پایه `httpx`:** ارتباط سریع، غیرمسدودکننده و دارای مکانیزم تلاش مجدد خودکار (`read_retries`) برای درخواست‌های خواندنی.
 - **تایپینگ کامل و مدل‌های داده تمیز (`dataclasses`):** نگاشت دقیق پاسخ‌های REST API سماد به مدل‌های `Program`، `Reserve`، `WeekOverview`، `ReserveResult` و `CancelResult`.
 - **بررسی قوانین پیش از ارسال درخواست:** جلوگیری محافظه‌کارانه از رزرو یا لغو غیرمجاز (`reserveRuleViolated`، `cancelRuleViolated`، `hideInPanel`).

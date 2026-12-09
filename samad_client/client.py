@@ -1,4 +1,4 @@
-"""کلاینت async برای REST API سماد (stu.iust.ac.ir) بر پایه‌ی httpx."""
+"""کلاینت async برای REST API سامانه تغذیه سماد (قابل استفاده برای تمام دانشگاه‌ها) بر پایه‌ی httpx."""
 from __future__ import annotations
 
 import asyncio
